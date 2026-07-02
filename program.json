@@ -1,0 +1,43 @@
+{
+  "title": "Menighetsweekend 21-23 August 2026",
+  "subtitle": "Velkommen til en helg med fellesskap, aktiviteter og gudstjeneste",
+  "days": [
+    {
+      "name": "Fredag 21.08.26",
+      "items": [
+        { "time": "17.00-18.00", "text": "Registrering på stedet" },
+        { "time": "18.00", "text": "Middag (taco?)" },
+        { "time": "19.00-19.30", "text": "Velkomstsamling" },
+        { "time": "19.30", "text": "Fellesskap med kaffe og kaker" },
+        { "time": "21.00", "text": "Lek og brettspill (Khaliun/Kristian?)" }
+      ]
+    },
+    {
+      "name": "Lørdag 22.08.26",
+      "items": [
+        { "time": "08.30-09.30", "text": "Frokost (og smøre matpakke) - barnefamilier tar ut frokost" },
+        { "time": "10.30", "text": "Felles møte med natursti (Daniel)" },
+        { "time": "12.00", "text": "Felles matpakkelunsj og fritid" },
+        { "time": "13.00", "text": "Seminar - dele oss etter hvert (kvinner og menn)" },
+        { "time": "13.00", "text": "Film først og barneleker ute (Siril spør Giraffen-gjengen)" },
+        { "time": "15.00", "text": "Frukt, bakst og brus/saft" },
+        { "time": "15.30", "text": "Organisert lek og aktiviteter - Cadmiel og Øystein (Khaliun)" },
+        { "time": "17.00", "text": "Middag" },
+        { "time": "19.00", "text": "Godteri, vafler og lek" },
+        { "time": "20.30", "text": "Lovsang med forbønn og deling" },
+        { "time": "22.00", "text": "Lek og gøy for ungdommer" }
+      ]
+    },
+    {
+      "name": "Søndag 23.08.26",
+      "items": [
+        { "time": "08.30-09.30", "text": "Frokost - barnefamilier tar ut frokost" },
+        { "time": "09.30-11.00", "text": "Pakking og rydding av hytter, fritid" },
+        { "time": "11.00", "text": "Gudstjeneste (Karianne/Emmanuel) - ungdommer leder lovsang" },
+        { "time": "12.30", "text": "Grilling av pølser" },
+        { "time": "13.30", "text": "Felles avslutning med velsignelsen" }
+      ]
+    }
+  ],
+  "footer": "Vi gleder oss til en fantastisk helg sammen!"
+}
