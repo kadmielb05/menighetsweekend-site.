@@ -1,6 +1,8 @@
 async function loadProgram() {
+  const cacheBuster = `?v=${Date.now()}`;
+
   try {
-    const response = await fetch("program.json", { cache: "no-store" });
+    const response = await fetch(`program.json${cacheBuster}`, { cache: "no-store" });
     if (!response.ok) {
       throw new Error("Kunne ikke lese programfilen.");
     }
